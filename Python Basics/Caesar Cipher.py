@@ -1,6 +1,6 @@
 def caesar(text, shift, encrypt = True):
 
-    if not isinstance(shift, int):
+    if not isinstance(shift, int) or isinstance(shift, bool):
         return "The shift must be an integer value."
 
     if shift < 0 or shift > 25:
