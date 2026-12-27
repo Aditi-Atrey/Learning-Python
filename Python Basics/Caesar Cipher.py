@@ -3,8 +3,8 @@ def caesar(text, shift, encrypt = True):
     if not isinstance(shift, int) or isinstance(shift, bool):
         return "The shift must be an integer value."
 
-    if shift < 0 or shift > 25:
-        return "The shift must be an integer between 1 and 25."
+    if shift < 1:
+        return 'Shift must be a positive integer.' 
 
     alphabet = "abcdefghijklmnopqrstuvwxyz"
 
